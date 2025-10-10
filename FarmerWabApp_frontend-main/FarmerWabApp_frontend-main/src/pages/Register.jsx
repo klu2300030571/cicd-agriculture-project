@@ -22,7 +22,7 @@ export default function Register() {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    axios.post('http://localhost:8080/api/users/register', form)
+    axios.post('http://localhost:8081/api/users/register', form)
       .then(res => {
         setMessage(res.data);
         if (res.data === 'User registered successfully') {
